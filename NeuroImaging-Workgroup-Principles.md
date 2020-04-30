@@ -14,3 +14,12 @@
 - Place the presenter's tutorial/code on a public repository so it is accessible to the public.
 - Share opportunities/resources to the community
 
+## Maintainer Responsibilities
+
+- finding a monthly presenter
+- reserving a space (I'm currently working with Vince)
+- updating the github with monthly notes
+- updating the github with presentations and code (when applicable)
+- keeping an eye out for opportunities/resources that researchers may find useful
+- recording the meeting (optional)
+- sending out a survey (~once a year) to see what people want to learn about
