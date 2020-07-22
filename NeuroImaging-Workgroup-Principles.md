@@ -23,3 +23,4 @@
 - keeping an eye out for opportunities/resources that researchers may find useful
 - recording the meeting (optional)
 - sending out a survey (~once a year) to see what people want to learn about
+- collaborate with [hacky hour](https://uihackyhour.github.io/) when interests align.
